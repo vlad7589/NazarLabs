@@ -1,57 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://ВАШ-ДОМЕН/index.html</loc>
+    <loc>https://nazarlabs.onrender.com/index.html</loc>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://ВАШ-ДОМЕН/tools.html</loc>
+    <loc>https://nazarlabs.onrender.com/tools.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ВАШ-ДОМЕН/learning.html</loc>
+    <loc>https://nazarlabs.onrender.com/learning.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://ВАШ-ДОМЕН/blog.html</loc>
+    <loc>https://nazarlabs.onrender.com/blog.html</loc>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://ВАШ-ДОМЕН/about.html</loc>
+    <loc>https://nazarlabs.onrender.com/about.html</loc>
     <changefreq>yearly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://ВАШ-ДОМЕН/text-ai.html</loc>
+    <loc>https://nazarlabs.onrender.com/text-ai.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ВАШ-ДОМЕН/image-ai.html</loc>
+    <loc>https://nazarlabs.onrender.com/image-ai.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ВАШ-ДОМЕН/video-ai.html</loc>
+    <loc>https://nazarlabs.onrender.com/video-ai.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ВАШ-ДОМЕН/courses.html</loc>
+    <loc>https://nazarlabs.onrender.com/courses.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ВАШ-ДОМЕН/guides.html</loc>
+    <loc>https://nazarlabs.onrender.com/guides.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://ВАШ-ДОМЕН/cases.html</loc>
+    <loc>https://nazarlabs.onrender.com/cases.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>

@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /profile.html
 
-Sitemap: 
+Sitemap: https://nazarlabs.onrender.com/index.html
